@@ -2,8 +2,8 @@
     "status": "success",
     "source": "live",
     "date": "19/12/2569",
-    "time": "00:50",
-    "updated_at": "2026-12-18 17:51:25",
+    "time": "04:40",
+    "updated_at": "2026-12-18 21:48:03",
     "data": [
         {
             "id": "S16",
@@ -12,16 +12,16 @@
             "raw_turbidity": "-",
             "is_high": false,
             "date": "19/12/2569",
-            "time": "00:50"
+            "time": "04:40"
         },
         {
             "id": "T5",
             "name": "แควใหญ่",
-            "turbidity": 10.4,
-            "raw_turbidity": "10.4",
+            "turbidity": 7.5,
+            "raw_turbidity": "7.5",
             "is_high": false,
             "date": "19/12/2569",
-            "time": "00:50"
+            "time": "04:40"
         },
         {
             "id": "S11",
@@ -30,34 +30,34 @@
             "raw_turbidity": "7.9",
             "is_high": false,
             "date": "19/12/2569",
-            "time": "00:50"
+            "time": "04:40"
         },
         {
             "id": "S9",
             "name": "ท่าม่วง",
-            "turbidity": 74.0,
-            "raw_turbidity": "74",
+            "turbidity": 4.9,
+            "raw_turbidity": "4.9",
             "is_high": false,
             "date": "19/12/2569",
-            "time": "00:50"
+            "time": "04:40"
         },
         {
             "id": "S12",
             "name": "บางเลน กม.35",
-            "turbidity": 18.0,
-            "raw_turbidity": "18.0",
+            "turbidity": 18.9,
+            "raw_turbidity": "18.9",
             "is_high": false,
             "date": "19/12/2569",
-            "time": "00:50"
+            "time": "04:40"
         },
         {
             "id": "S14",
             "name": "คลองตะวันตก กม.14",
-            "turbidity": 22.9,
-            "raw_turbidity": "22.9",
+            "turbidity": 25.6,
+            "raw_turbidity": "25.6",
             "is_high": false,
             "date": "19/12/2569",
-            "time": "00:50"
+            "time": "04:40"
         }
     ]
 }
