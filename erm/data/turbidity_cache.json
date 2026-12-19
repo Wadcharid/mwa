@@ -2,8 +2,8 @@
     "status": "success",
     "source": "live",
     "date": "20/12/2569",
-    "time": "00:20",
-    "updated_at": "2026-12-19 17:20:17",
+    "time": "03:20",
+    "updated_at": "2026-12-19 20:28:02",
     "data": [
         {
             "id": "S16",
@@ -12,52 +12,52 @@
             "raw_turbidity": "-",
             "is_high": false,
             "date": "20/12/2569",
-            "time": "00:10"
+            "time": "03:20"
         },
         {
             "id": "T5",
             "name": "แควใหญ่",
-            "turbidity": 3.0,
-            "raw_turbidity": "3.0",
+            "turbidity": 0.3,
+            "raw_turbidity": "0.3",
             "is_high": false,
             "date": "20/12/2569",
-            "time": "00:10"
+            "time": "03:20"
         },
         {
             "id": "S11",
             "name": "แม่กลอง",
-            "turbidity": 9.4,
-            "raw_turbidity": "9.4",
+            "turbidity": 8.8,
+            "raw_turbidity": "8.8",
             "is_high": false,
             "date": "20/12/2569",
-            "time": "00:10"
+            "time": "03:20"
         },
         {
             "id": "S9",
             "name": "ท่าม่วง",
-            "turbidity": 5.1,
-            "raw_turbidity": "5.1",
+            "turbidity": 4.8,
+            "raw_turbidity": "4.8",
             "is_high": false,
             "date": "20/12/2569",
-            "time": "00:10"
+            "time": "03:20"
         },
         {
             "id": "S12",
             "name": "บางเลน กม.35",
-            "turbidity": 19.8,
-            "raw_turbidity": "19.8",
+            "turbidity": 18.1,
+            "raw_turbidity": "18.1",
             "is_high": false,
             "date": "20/12/2569",
-            "time": "00:10"
+            "time": "03:20"
         },
         {
             "id": "S14",
             "name": "คลองตะวันตก กม.14",
-            "turbidity": 26.2,
-            "raw_turbidity": "26.2",
+            "turbidity": 27.2,
+            "raw_turbidity": "27.2",
             "is_high": false,
             "date": "20/12/2569",
-            "time": "00:20"
+            "time": "03:20"
         }
     ]
 }
