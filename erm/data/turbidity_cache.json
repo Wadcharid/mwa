@@ -2,8 +2,8 @@
     "status": "success",
     "source": "live",
     "date": "21/12/2569",
-    "time": "02:10",
-    "updated_at": "2026-12-20 19:12:04",
+    "time": "05:30",
+    "updated_at": "2026-12-20 22:31:38",
     "data": [
         {
             "id": "S16",
@@ -12,52 +12,52 @@
             "raw_turbidity": "-",
             "is_high": false,
             "date": "21/12/2569",
-            "time": "02:10"
+            "time": "05:30"
         },
         {
             "id": "T5",
             "name": "แควใหญ่",
-            "turbidity": 21.1,
-            "raw_turbidity": "21.1",
+            "turbidity": 0.2,
+            "raw_turbidity": "0.2",
             "is_high": false,
             "date": "21/12/2569",
-            "time": "02:10"
+            "time": "05:30"
         },
         {
             "id": "S11",
             "name": "แม่กลอง",
-            "turbidity": 7.5,
-            "raw_turbidity": "7.5",
+            "turbidity": 8.2,
+            "raw_turbidity": "8.2",
             "is_high": false,
             "date": "21/12/2569",
-            "time": "02:10"
+            "time": "05:30"
         },
         {
             "id": "S9",
             "name": "ท่าม่วง",
-            "turbidity": 6.0,
-            "raw_turbidity": "6.0",
+            "turbidity": 6.3,
+            "raw_turbidity": "6.3",
             "is_high": false,
             "date": "21/12/2569",
-            "time": "02:10"
+            "time": "05:30"
         },
         {
             "id": "S12",
             "name": "บางเลน กม.35",
-            "turbidity": 18.8,
-            "raw_turbidity": "18.8",
+            "turbidity": 20.9,
+            "raw_turbidity": "20.9",
             "is_high": false,
             "date": "21/12/2569",
-            "time": "02:10"
+            "time": "05:30"
         },
         {
             "id": "S14",
             "name": "คลองตะวันตก กม.14",
-            "turbidity": 34.5,
-            "raw_turbidity": "34.5",
+            "turbidity": 37.0,
+            "raw_turbidity": "37.0",
             "is_high": false,
             "date": "21/12/2569",
-            "time": "02:10"
+            "time": "05:30"
         }
     ]
 }
