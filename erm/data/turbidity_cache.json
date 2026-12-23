@@ -1,9 +1,9 @@
 {
     "status": "success",
     "source": "live",
-    "date": "23/12/2569",
-    "time": "21:40",
-    "updated_at": "2026-12-23 14:48:11",
+    "date": "24/12/2569",
+    "time": "03:30",
+    "updated_at": "2026-12-23 20:31:36",
     "data": [
         {
             "id": "S16",
@@ -11,53 +11,53 @@
             "turbidity": null,
             "raw_turbidity": "-",
             "is_high": false,
-            "date": "23/12/2569",
-            "time": "21:40"
+            "date": "24/12/2569",
+            "time": "03:30"
         },
         {
             "id": "T5",
             "name": "แควใหญ่",
-            "turbidity": null,
-            "raw_turbidity": "-",
+            "turbidity": 11.5,
+            "raw_turbidity": "11.5",
             "is_high": false,
-            "date": "23/12/2569",
-            "time": "21:40"
+            "date": "24/12/2569",
+            "time": "03:30"
         },
         {
             "id": "S11",
             "name": "แม่กลอง",
-            "turbidity": 9.7,
-            "raw_turbidity": "9.7",
+            "turbidity": 7.7,
+            "raw_turbidity": "7.7",
             "is_high": false,
-            "date": "23/12/2569",
-            "time": "21:40"
+            "date": "24/12/2569",
+            "time": "03:30"
         },
         {
             "id": "S9",
             "name": "ท่าม่วง",
-            "turbidity": 6.6,
-            "raw_turbidity": "6.6",
+            "turbidity": 6.9,
+            "raw_turbidity": "6.9",
             "is_high": false,
-            "date": "23/12/2569",
-            "time": "21:40"
+            "date": "24/12/2569",
+            "time": "03:30"
         },
         {
             "id": "S12",
             "name": "บางเลน กม.35",
-            "turbidity": 15.6,
-            "raw_turbidity": "15.6",
+            "turbidity": 16.8,
+            "raw_turbidity": "16.8",
             "is_high": false,
-            "date": "23/12/2569",
-            "time": "21:40"
+            "date": "24/12/2569",
+            "time": "03:30"
         },
         {
             "id": "S14",
             "name": "คลองตะวันตก กม.14",
-            "turbidity": 23.8,
-            "raw_turbidity": "23.8",
+            "turbidity": 22.4,
+            "raw_turbidity": "22.4",
             "is_high": false,
-            "date": "23/12/2569",
-            "time": "21:40"
+            "date": "24/12/2569",
+            "time": "03:30"
         }
     ]
 }
