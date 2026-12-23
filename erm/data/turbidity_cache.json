@@ -2,17 +2,17 @@
     "status": "success",
     "source": "live",
     "date": "23/12/2569",
-    "time": "07:40",
-    "updated_at": "2026-12-23 00:49:04",
+    "time": "13:50",
+    "updated_at": "2026-12-23 07:00:14",
     "data": [
         {
             "id": "S16",
             "name": "แควน้อย",
-            "turbidity": 22.6,
-            "raw_turbidity": "22.6",
+            "turbidity": null,
+            "raw_turbidity": "18,530,500",
             "is_high": false,
             "date": "23/12/2569",
-            "time": "07:40"
+            "time": "13:50"
         },
         {
             "id": "T5",
@@ -21,43 +21,43 @@
             "raw_turbidity": "-",
             "is_high": false,
             "date": "23/12/2569",
-            "time": "07:40"
+            "time": "13:50"
         },
         {
             "id": "S11",
             "name": "แม่กลอง",
-            "turbidity": 10.9,
-            "raw_turbidity": "10.9",
+            "turbidity": 9.2,
+            "raw_turbidity": "9.2",
             "is_high": false,
             "date": "23/12/2569",
-            "time": "07:40"
+            "time": "13:40"
         },
         {
             "id": "S9",
             "name": "ท่าม่วง",
-            "turbidity": 8.3,
-            "raw_turbidity": "8.3",
+            "turbidity": 9.1,
+            "raw_turbidity": "9.1",
             "is_high": false,
             "date": "23/12/2569",
-            "time": "07:40"
+            "time": "13:50"
         },
         {
             "id": "S12",
             "name": "บางเลน กม.35",
-            "turbidity": 20.8,
-            "raw_turbidity": "20.8",
+            "turbidity": 15.9,
+            "raw_turbidity": "15.9",
             "is_high": false,
             "date": "23/12/2569",
-            "time": "07:40"
+            "time": "13:50"
         },
         {
             "id": "S14",
             "name": "คลองตะวันตก กม.14",
-            "turbidity": 25.1,
-            "raw_turbidity": "25.1",
+            "turbidity": 20.3,
+            "raw_turbidity": "20.3",
             "is_high": false,
             "date": "23/12/2569",
-            "time": "07:40"
+            "time": "13:50"
         }
     ]
 }
