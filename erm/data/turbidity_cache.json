@@ -2,17 +2,17 @@
     "status": "success",
     "source": "live",
     "date": "23/12/2569",
-    "time": "13:50",
-    "updated_at": "2026-12-23 07:00:14",
+    "time": "21:40",
+    "updated_at": "2026-12-23 14:48:11",
     "data": [
         {
             "id": "S16",
             "name": "แควน้อย",
             "turbidity": null,
-            "raw_turbidity": "18,530,500",
+            "raw_turbidity": "-",
             "is_high": false,
             "date": "23/12/2569",
-            "time": "13:50"
+            "time": "21:40"
         },
         {
             "id": "T5",
@@ -21,43 +21,43 @@
             "raw_turbidity": "-",
             "is_high": false,
             "date": "23/12/2569",
-            "time": "13:50"
+            "time": "21:40"
         },
         {
             "id": "S11",
             "name": "แม่กลอง",
-            "turbidity": 9.2,
-            "raw_turbidity": "9.2",
+            "turbidity": 9.7,
+            "raw_turbidity": "9.7",
             "is_high": false,
             "date": "23/12/2569",
-            "time": "13:40"
+            "time": "21:40"
         },
         {
             "id": "S9",
             "name": "ท่าม่วง",
-            "turbidity": 9.1,
-            "raw_turbidity": "9.1",
+            "turbidity": 6.6,
+            "raw_turbidity": "6.6",
             "is_high": false,
             "date": "23/12/2569",
-            "time": "13:50"
+            "time": "21:40"
         },
         {
             "id": "S12",
             "name": "บางเลน กม.35",
-            "turbidity": 15.9,
-            "raw_turbidity": "15.9",
+            "turbidity": 15.6,
+            "raw_turbidity": "15.6",
             "is_high": false,
             "date": "23/12/2569",
-            "time": "13:50"
+            "time": "21:40"
         },
         {
             "id": "S14",
             "name": "คลองตะวันตก กม.14",
-            "turbidity": 20.3,
-            "raw_turbidity": "20.3",
+            "turbidity": 23.8,
+            "raw_turbidity": "23.8",
             "is_high": false,
             "date": "23/12/2569",
-            "time": "13:50"
+            "time": "21:40"
         }
     ]
 }
