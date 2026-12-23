@@ -2,62 +2,62 @@
     "status": "success",
     "source": "live",
     "date": "23/12/2569",
-    "time": "03:40",
-    "updated_at": "2026-12-22 20:45:07",
+    "time": "07:40",
+    "updated_at": "2026-12-23 00:49:04",
     "data": [
         {
             "id": "S16",
             "name": "แควน้อย",
-            "turbidity": 23.7,
-            "raw_turbidity": "23.7",
+            "turbidity": 22.6,
+            "raw_turbidity": "22.6",
             "is_high": false,
             "date": "23/12/2569",
-            "time": "03:40"
+            "time": "07:40"
         },
         {
             "id": "T5",
             "name": "แควใหญ่",
-            "turbidity": 0.2,
-            "raw_turbidity": "0.2",
+            "turbidity": null,
+            "raw_turbidity": "-",
             "is_high": false,
             "date": "23/12/2569",
-            "time": "03:40"
+            "time": "07:40"
         },
         {
             "id": "S11",
             "name": "แม่กลอง",
-            "turbidity": 9.7,
-            "raw_turbidity": "9.7",
+            "turbidity": 10.9,
+            "raw_turbidity": "10.9",
             "is_high": false,
             "date": "23/12/2569",
-            "time": "03:40"
+            "time": "07:40"
         },
         {
             "id": "S9",
             "name": "ท่าม่วง",
-            "turbidity": 6.2,
-            "raw_turbidity": "6.2",
+            "turbidity": 8.3,
+            "raw_turbidity": "8.3",
             "is_high": false,
             "date": "23/12/2569",
-            "time": "03:40"
+            "time": "07:40"
         },
         {
             "id": "S12",
             "name": "บางเลน กม.35",
-            "turbidity": 20.7,
-            "raw_turbidity": "20.7",
+            "turbidity": 20.8,
+            "raw_turbidity": "20.8",
             "is_high": false,
             "date": "23/12/2569",
-            "time": "03:40"
+            "time": "07:40"
         },
         {
             "id": "S14",
             "name": "คลองตะวันตก กม.14",
-            "turbidity": 27.1,
-            "raw_turbidity": "27.1",
+            "turbidity": 25.1,
+            "raw_turbidity": "25.1",
             "is_high": false,
             "date": "23/12/2569",
-            "time": "03:40"
+            "time": "07:40"
         }
     ]
 }
