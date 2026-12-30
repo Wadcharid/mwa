@@ -2,8 +2,8 @@
     "status": "success",
     "source": "live",
     "date": "30/12/2569",
-    "time": "05:10",
-    "updated_at": "2026-12-29 22:10:19",
+    "time": "09:40",
+    "updated_at": "2026-12-30 02:44:45",
     "data": [
         {
             "id": "S16",
@@ -12,7 +12,7 @@
             "raw_turbidity": "-",
             "is_high": false,
             "date": "30/12/2569",
-            "time": "05:00"
+            "time": "09:40"
         },
         {
             "id": "T5",
@@ -21,43 +21,43 @@
             "raw_turbidity": "-",
             "is_high": false,
             "date": "30/12/2569",
-            "time": "05:00"
+            "time": "09:40"
         },
         {
             "id": "S11",
             "name": "แม่กลอง",
-            "turbidity": 9.1,
-            "raw_turbidity": "9.1",
+            "turbidity": 8.8,
+            "raw_turbidity": "8.8",
             "is_high": false,
             "date": "30/12/2569",
-            "time": "05:10"
+            "time": "09:40"
         },
         {
             "id": "S9",
             "name": "ท่าม่วง",
-            "turbidity": 5.7,
-            "raw_turbidity": "5.7",
+            "turbidity": 6.8,
+            "raw_turbidity": "6.8",
             "is_high": false,
             "date": "30/12/2569",
-            "time": "05:10"
+            "time": "09:40"
         },
         {
             "id": "S12",
             "name": "บางเลน กม.35",
-            "turbidity": 15.3,
-            "raw_turbidity": "15.3",
+            "turbidity": 16.1,
+            "raw_turbidity": "16.1",
             "is_high": false,
             "date": "30/12/2569",
-            "time": "05:10"
+            "time": "09:40"
         },
         {
             "id": "S14",
             "name": "คลองตะวันตก กม.14",
-            "turbidity": 18.4,
-            "raw_turbidity": "18.4",
+            "turbidity": 17.4,
+            "raw_turbidity": "17.4",
             "is_high": false,
             "date": "30/12/2569",
-            "time": "05:10"
+            "time": "09:40"
         }
     ]
 }
